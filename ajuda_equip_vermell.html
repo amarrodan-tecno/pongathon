@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afegim puntuació al Pong</title>
+<style>
+  :root { --fons:#f3f5f7; --text:#17212b; --caixa:#fff; --accent:#0b5ed7; color-scheme: light; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fons:#111a22; --text:#e8eef3; --caixa:#1b2732; --accent:#7fb4ff; color-scheme: dark; }
+  }
+  body { background:var(--fons); color:var(--text); font:18px/1.6 system-ui, sans-serif; margin:0; padding:24px; }
+  main { max-width:620px; margin:0 auto; }
+  h1 { line-height:1.2; margin-top:0; }
+  h2 { font-size:1.2rem; margin-top:2rem; }
+  a { color:var(--accent); font-weight:600; }
+  li { margin-bottom:.5rem; }
+  pre { background:#000; color:#fff; padding:20px; border-radius:6px; overflow-x:auto; font-size:16px; line-height:1.5; }
+  code { font-family:ui-monospace, Consolas, monospace; }
+  .garlanda { text-align:center; font-size:1.5rem; letter-spacing:.4em; overflow:hidden; white-space:nowrap; }
+  main h1, main h2 { color:#c0262d; }
+  pre { border:4px solid #1f7a4a; }
+  .neu { position:fixed; top:-2em; pointer-events:none; color:#8fb8de; animation:cau linear infinite; }
+  @keyframes cau { to { transform:translateY(110vh) rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .neu { display:none; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="garlanda" aria-hidden="true">🎄⭐🎁🔔🎄⭐🎁🔔🎄</div>
+  <h1>Afegim puntuació al Pong 🎅</h1>
+
+  <h2>Consulta la referència</h2>
+  <ul>
+    <li><a href="https://processing.org/reference/increment" target="_blank" rel="noopener"><code>++</code> (increment)</a>: per sumar 1 a una variable.</li>
+    <li><a href="https://processing.org/reference/text_" target="_blank" rel="noopener"><code>text()</code></a>: per escriure a la pantalla.</li>
+  </ul>
+
+  <h2>Exemple: un comptador de clics</h2>
+  <p>Copia’l a Processing, executa’l i fes clic a la finestra.</p>
+<pre><code>int clics = 0;
+
+void setup() {
+  size(300, 200);
+  textSize(32);
+}
+
+void draw() {
+  background(0);
+  text(clics, 140, 100);
+}
+
+void mousePressed() {
+  clics++;
+}</code></pre>
+  <div class="garlanda" aria-hidden="true">⛄🎄⛄🎄⛄</div>
+</main>
+<span class="neu" aria-hidden="true" style="left:3%;animation-duration:11s;animation-delay:-2s">❄</span>
+<span class="neu" aria-hidden="true" style="left:12%;animation-duration:15s;animation-delay:-9s">❄</span>
+<span class="neu" aria-hidden="true" style="left:24%;animation-duration:13s;animation-delay:-5s">❄</span>
+<span class="neu" aria-hidden="true" style="left:71%;animation-duration:12s;animation-delay:-1s">❄</span>
+<span class="neu" aria-hidden="true" style="left:83%;animation-duration:16s;animation-delay:-11s">❄</span>
+<span class="neu" aria-hidden="true" style="left:91%;animation-duration:10s;animation-delay:-6s">❄</span>
+<span class="neu" aria-hidden="true" style="left:96%;animation-duration:14s;animation-delay:-3s">❄</span>
+
+</body>
+</html>
