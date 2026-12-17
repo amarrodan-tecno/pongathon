@@ -7,7 +7,6 @@ int score = 0; // Emmagatzema la puntuació del joc
 void setup() {
   size(600, 400);
   rectMode(CENTER);
-  noStroke(); // Sense vores negres
   pilotaX = width / 2;
   pilotaY = height / 2;
 }
